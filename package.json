@@ -1,0 +1,21 @@
+{
+  "name": "apex-moto-showroom",
+  "version": "1.0.0",
+  "description": "Sports Bike Showroom full-stack web application with Node.js, Express, and interactive frontend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "keywords": [
+    "sports-bike",
+    "showroom",
+    "nodejs",
+    "express"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEX MOTO — Superbike &amp; Sports Bike Showroom</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="28" height="28" fill="none">
+            <path d="M4 26L17 7h6L12 26H4Z" fill="#ef4444" />
+            <path d="M16 26L25 11h7L23 26h-7Z" fill="#f4f4f5" />
+          </svg>
+        </span>
+        <div>
+          <span class="brand-name">APEX MOTO</span>
+          <span class="brand-sub">SUPERBIKE SHOWROOM</span>
+        </div>
+      </a>
+
+      <div class="topbar-stats" id="topbarStats" aria-label="Showroom live stats">
+        <div class="stat-chip">
+          <span class="stat-label">Models</span>
+          <strong id="statModels">—</strong>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-label">In Stock</span>
+          <strong id="statStock">—</strong>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-label">Bookings</span>
+          <strong id="statBookings">—</strong>
+        </div>
+      </div>
+
+      <nav class="topbar-actions">
+        <button type="button" class="btn btn-ghost" id="openCompareBtn" disabled>
+          Compare (<span id="compareCount">0</span>/3)
+        </button>
+        <button type="button" class="btn btn-outline" id="openAdminBtn">
+          Showroom Admin
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            2026 FACTORY HOMOLOGATION FLOOR
+          </div>
+          <h1>Precision Engineered. <span class="accent-text">Track Proven.</span></h1>
+          <p class="hero-lead" id="heroDescription">
+            Explore factory superbikes, supercharged hypersports, and track-ready Italian V4s.
+            Compare telemetry, estimate financing, and reserve your machine or schedule a private test ride.
+          </p>
+
+          <div class="hero-kpis" id="heroKpis">
+            <div class="kpi-box">
+              <span class="kpi-label">Flagship Output</span>
+              <strong id="heroHp">240.5 HP</strong>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">0–100 km/h</span>
+              <strong id="heroAccel">2.6 s</strong>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">Top Speed</span>
+              <strong id="heroSpeed">332 km/h</strong>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">Dry Weight</span>
+              <strong id="heroWeight">172 kg</strong>
+            </div>
+          </div>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" id="heroInspectBtn">
+              Inspect Flagship &amp; Book
+            </button>
+            <a href="#showroom-floor" class="btn btn-ghost">Browse All Machines</a>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="stage-header">
+            <span class="stage-tag" id="heroBadge">Flagship Track Weapon</span>
+            <span class="stage-model" id="heroModelLabel">Ducati Panigale V4 R</span>
+          </div>
+          <div class="stage-art" id="heroBikeArt"></div>
+          <div class="stage-footer">
+            <div class="stage-price" id="heroPrice">$45,495</div>
+            <div class="stage-switcher" id="heroSwitcher" aria-label="Featured bikes switcher"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showroom-section" id="showroom-floor">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Showroom Floor</h2>
+            <p>Filter by marque, racing class, or live inventory availability.</p>
+          </div>
+          <div class="result-meta" id="resultCount">Loading inventory...</div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="search-wrap">
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Search Ducati, Ninja H2R, V4, 1000cc..."
+              aria-label="Search sports bikes"
+            />
+          </div>
+
+          <div class="filter-controls">
+            <select id="categorySelect" aria-label="Filter by category">
+              <option value="All">All Categories</option>
+            </select>
+
+            <select id="sortSelect" aria-label="Sort bikes">
+              <option value="featured">Sort: Featured First</option>
+              <option value="hp_desc">Sort: Highest Horsepower</option>
+              <option value="top_speed_desc">Sort: Highest Top Speed</option>
+              <option value="price_asc">Sort: Price Low to High</option>
+              <option value="price_desc">Sort: Price High to Low</option>
+            </select>
+
+            <label class="toggle-chip">
+              <input type="checkbox" id="inStockToggle" />
+              <span>In Stock Only</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="brand-pills" id="brandPills" role="tablist" aria-label="Filter by brand"></div>
+
+        <div class="bike-grid" id="bikeGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>APEX MOTO SHOWROOM</strong>
+        <span>Node.js + Express REST API • Real-time Inventory &amp; Test Ride Scheduling</span>
+      </div>
+      <div class="footer-links">
+        <a href="/api/health" target="_blank" rel="noopener">API Health</a>
+        <a href="/api/bikes" target="_blank" rel="noopener">Inventory JSON</a>
+        <a href="/api/bookings" target="_blank" rel="noopener">Bookings JSON</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Compare Tray -->
+  <div class="compare-tray hidden" id="compareTray">
+    <div class="container compare-tray-inner">
+      <div class="compare-slots" id="compareSlots"></div>
+      <div class="compare-tray-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="clearCompareBtn">Clear</button>
+        <button type="button" class="btn btn-primary btn-sm" id="launchCompareModalBtn">
+          Compare Specs
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bike Detail & Booking Modal -->
+  <div class="modal-backdrop hidden" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="modal-card modal-wide">
+      <button type="button" class="modal-close" id="closeDetailModal" aria-label="Close modal">&times;</button>
+      <div class="detail-layout">
+        <div class="detail-visual-col">
+          <div class="detail-badges">
+            <span class="badge badge-category" id="detailCategory">Superbike</span>
+            <span class="badge badge-stock" id="detailStockBadge">In Stock</span>
+          </div>
+          <h2 id="detailTitle">Ducati Panigale V4 R</h2>
+          <p class="detail-subtitle" id="detailEngineType"></p>
+
+          <div class="detail-art-frame" id="detailArtFrame"></div>
+
+          <div class="detail-color-row">
+            <span class="label-muted">Factory Livery:</span>
+            <div class="swatch-list" id="detailSwatches"></div>
+            <strong id="detailSelectedColorName"></strong>
+          </div>
+
+          <p class="detail-description" id="detailDescription"></p>
+
+          <div class="spec-grid" id="detailSpecs"></div>
+
+          <div class="finance-box">
+            <div class="finance-head">
+              <h3>Financing &amp; EMI Estimator</h3>
+              <span class="finance-monthly" id="emiOutput">$0 / mo</span>
+            </div>
+            <div class="finance-sliders">
+              <label>
+                <span>Down Payment: <strong id="downPctLabel">20%</strong> (<span id="downAmtLabel">$0</span>)</span>
+                <input type="range" id="downPctRange" min="10" max="60" step="5" value="20" />
+              </label>
+              <label>
+                <span>Tenure: <strong id="tenureLabel">48 months</strong></span>
+                <input type="range" id="tenureRange" min="12" max="72" step="12" value="48" />
+              </label>
+              <label>
+                <span>APR: <strong id="aprLabel">6.9%</strong></span>
+                <input type="range" id="aprRange" min="2.9" max="12.9" step="0.5" value="6.9" />
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-booking-col">
+          <div class="booking-tabs" role="tablist">
+            <button type="button" class="tab-btn active" data-booking-type="test_ride">
+              Book Test Ride
+            </button>
+            <button type="button" class="tab-btn" data-booking-type="reservation">
+              Reserve Unit
+            </button>
+          </div>
+
+          <p class="booking-hint" id="bookingHint">
+            Schedule a guided 30-minute paddock &amp; highway test ride with our track specialist.
+          </p>
+
+          <form id="bookingForm" class="booking-form">
+            <input type="hidden" id="bookingBikeId" />
+            <input type="hidden" id="bookingType" value="test_ride" />
+
+            <label>
+              Full Name
+              <input type="text" id="customerName" required placeholder="e.g. Jordan Rivera" />
+            </label>
+
+            <label>
+              Email Address
+              <input type="email" id="customerEmail" required placeholder="jordan@example.com" />
+            </label>
+
+            <label>
+              Phone Number
+              <input type="tel" id="customerPhone" required placeholder="+1 415 555 0199" />
+            </label>
+
+            <label>
+              Preferred Date
+              <input type="date" id="preferredDate" required />
+            </label>
+
+            <label>
+              Rider Notes / Gear Size (Optional)
+              <textarea id="bookingNotes" rows="3" placeholder="Helmet size, track experience, or trade-in details..."></textarea>
+            </label>
+
+            <div class="form-alert hidden" id="bookingAlert"></div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="bookingSubmitBtn">
+              Confirm Test Ride Request
+            </button>
+          </form>
+
+          <div class="booking-ticket hidden" id="bookingTicket">
+            <div class="ticket-badge">CONFIRMED REQUEST</div>
+            <h3 id="ticketRef">BK-1003</h3>
+            <p id="ticketSummary"></p>
+            <button type="button" class="btn btn-outline btn-block" id="bookAnotherBtn">
+              Submit Another Request
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div class="modal-backdrop hidden" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="compareModalTitle">
+    <div class="modal-card modal-wide">
+      <button type="button" class="modal-close" id="closeCompareModal" aria-label="Close comparison">&times;</button>
+      <h2 id="compareModalTitle">Telemetry &amp; Spec Comparison</h2>
+      <p class="label-muted">Best-in-group metrics are highlighted in racing amber.</p>
+      <div class="compare-table-wrap" id="compareTableWrap"></div>
+    </div>
+  </div>
+
+  <!-- Showroom Admin Drawer -->
+  <aside class="drawer-backdrop hidden" id="adminDrawer" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div>
+          <h2 id="adminTitle">Showroom Operations</h2>
+          <p class="label-muted">Manage live inventory, test rides, and unit reservations.</p>
+        </div>
+        <button type="button" class="modal-close" id="closeAdminDrawer" aria-label="Close admin panel">&times;</button>
+      </div>
+
+      <div class="admin-tabs">
+        <button type="button" class="tab-btn active" data-admin-tab="bookings">
+          Bookings (<span id="adminBookingsCount">0</span>)
+        </button>
+        <button type="button" class="tab-btn" data-admin-tab="inventory">
+          Inventory Control
+        </button>
+        <button type="button" class="tab-btn" data-admin-tab="add-bike">
+          + Add Bike
+        </button>
+      </div>
+
+      <div class="admin-pane" id="adminPaneBookings"></div>
+      <div class="admin-pane hidden" id="adminPaneInventory"></div>
+      <div class="admin-pane hidden" id="adminPaneAddBike">
+        <form id="addBikeForm" class="booking-form">
+          <div class="two-col">
+            <label>
+              Brand
+              <input type="text" id="newBrand" required placeholder="e.g. Triumph" />
+            </label>
+            <label>
+              Model
+              <input type="text" id="newModel" required placeholder="e.g. Daytona 765 Moto2" />
+            </label>
+          </div>
+          <div class="two-col">
+            <label>
+              Category
+              <select id="newCategory">
+                <option value="Superbike">Superbike</option>
+                <option value="Supersport">Supersport</option>
+                <option value="Hypersport">Hypersport</option>
+                <option value="Track Special">Track Special</option>
+              </select>
+            </label>
+            <label>
+              Price (USD)
+              <input type="number" id="newPrice" required min="1000" step="50" value="22500" />
+            </label>
+          </div>
+          <div class="three-col">
+            <label>
+              Engine (cc)
+              <input type="number" id="newCc" required min="125" value="998" />
+            </label>
+            <label>
+              Horsepower
+              <input type="number" id="newHp" required min="20" step="0.5" value="205" />
+            </label>
+            <label>
+              Top Speed (km/h)
+              <input type="number" id="newTopSpeed" required min="120" value="300" />
+            </label>
+          </div>
+          <div class="three-col">
+            <label>
+              Weight (kg)
+              <input type="number" id="newWeight" required min="100" value="196" />
+            </label>
+            <label>
+              Initial Stock
+              <input type="number" id="newStock" required min="0" value="2" />
+            </label>
+            <label>
+              Livery Hex
+              <input type="color" id="newColorHex" value="#ef4444" />
+            </label>
+          </div>
+          <label>
+            Engine Architecture
+            <input type="text" id="newEngineType" placeholder="Inline-4 DOHC Titanium" />
+          </label>
+          <label>
+            Showroom Description
+            <textarea id="newDescription" rows="2" placeholder="Highlight aero, electronics, and chassis package..."></textarea>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="newFeatured" />
+            <span>Feature on Hero Spotlight</span>
+          </label>
+          <div class="form-alert hidden" id="addBikeAlert"></div>
+          <button type="submit" class="btn btn-primary btn-block">Add Bike to Showroom</button>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="/bike-art.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

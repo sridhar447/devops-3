@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: biker-app
+  labels:
+    app: biker-app
+spec:
+  replicas: 3
+  selectors:
+    matchlabels:
+      app: biker-app
+  template:
+    metadata:
+      labels:
+        app: biker-app
+    spec:
+      containers:
+        - name: biker-app
+          image: bikerapp:latest
+          ports:
+          - containerport: 3000

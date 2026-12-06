@@ -1,0 +1,326 @@
+{
+  "bikes": [
+    {
+      "id": "ducati-panigale-v4r",
+      "brand": "Ducati",
+      "model": "Panigale V4 R",
+      "year": 2026,
+      "category": "Track Special",
+      "price": 45495,
+      "engineCc": 998,
+      "engineType": "Desmosedici Stradale R 90° V4",
+      "horsepower": 240.5,
+      "torqueNm": 111.3,
+      "topSpeedKmh": 332,
+      "zeroToHundredSec": 2.6,
+      "weightKg": 172,
+      "seatHeightMm": 850,
+      "fuelCapacityL": 17,
+      "transmission": "6-speed w/ DQS up/down",
+      "brakes": "Brembo Stylema R 4-piston",
+      "suspension": "Öhlins NPX 25/30 pressurized",
+      "badge": "Flagship Track Weapon",
+      "featured": true,
+      "stock": 2,
+      "silhouette": "superbike",
+      "colorOptions": [
+        {
+          "name": "Ducati Red",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Carbon Stealth",
+          "hex": "#27272a"
+        },
+        {
+          "name": "Tricolore White",
+          "hex": "#e4e4e7"
+        }
+      ],
+      "description": "Born from MotoGP and WorldSBK DNA with a 16,500 rpm Desmosedici Stradale R engine, dry clutch, and carbon-fiber biplane wings."
+    },
+    {
+      "id": "kawasaki-ninja-h2r",
+      "brand": "Kawasaki",
+      "model": "Ninja H2R",
+      "year": 2026,
+      "category": "Hypersport",
+      "price": 58100,
+      "engineCc": 998,
+      "engineType": "Supercharged Inline-4 DOHC",
+      "horsepower": 310,
+      "torqueNm": 165,
+      "topSpeedKmh": 380,
+      "zeroToHundredSec": 2.5,
+      "weightKg": 216,
+      "seatHeightMm": 830,
+      "fuelCapacityL": 17,
+      "transmission": "6-speed dog-ring",
+      "brakes": "Brembo Stylema monobloc",
+      "suspension": "KYB AOS-II racing fork",
+      "badge": "Supercharged",
+      "featured": true,
+      "stock": 1,
+      "silhouette": "hypersport",
+      "colorOptions": [
+        {
+          "name": "Mirror Coated Matte Spark Black",
+          "hex": "#18181b"
+        },
+        {
+          "name": "KRT Emerald Lime",
+          "hex": "#22c55e"
+        }
+      ],
+      "description": "Closed-course hyperbike powered by an in-house centrifugal supercharger delivering 310 hp with ram-air and full carbon aero winglets."
+    },
+    {
+      "id": "bmw-m1000rr",
+      "brand": "BMW",
+      "model": "M 1000 RR",
+      "year": 2026,
+      "category": "Superbike",
+      "price": 33995,
+      "engineCc": 999,
+      "engineType": "ShiftCam Inline-4 Titanium Valves",
+      "horsepower": 212,
+      "torqueNm": 113,
+      "topSpeedKmh": 314,
+      "zeroToHundredSec": 2.8,
+      "weightKg": 192,
+      "seatHeightMm": 832,
+      "fuelCapacityL": 16.5,
+      "transmission": "6-speed w/ M Quickshifter",
+      "brakes": "M Carbon Ceramic / Nissin",
+      "suspension": "Marzocchi 45mm USD",
+      "badge": "M Competition",
+      "featured": true,
+      "stock": 3,
+      "silhouette": "superbike",
+      "colorOptions": [
+        {
+          "name": "Light White M Motorsport",
+          "hex": "#f4f4f5"
+        },
+        {
+          "name": "Blackstorm Metallic",
+          "hex": "#1f2937"
+        },
+        {
+          "name": "M Racing Blue",
+          "hex": "#2563eb"
+        }
+      ],
+      "description": "Homologated superbike engineered in the wind tunnel with high-downforce M carbon aero, M carbon wheels, and titanium Akrapovič exhaust."
+    },
+    {
+      "id": "yamaha-yzf-r1m",
+      "brand": "Yamaha",
+      "model": "YZF-R1M",
+      "year": 2026,
+      "category": "Superbike",
+      "price": 27699,
+      "engineCc": 998,
+      "engineType": "CP4 Crossplane Inline-4",
+      "horsepower": 200,
+      "torqueNm": 113.3,
+      "topSpeedKmh": 299,
+      "zeroToHundredSec": 2.8,
+      "weightKg": 202,
+      "seatHeightMm": 860,
+      "fuelCapacityL": 17,
+      "transmission": "6-speed w/ QSS",
+      "brakes": "Brembo Stylema radial",
+      "suspension": "Öhlins Electronic Racing NPX",
+      "badge": "Crossplane CP4",
+      "featured": false,
+      "stock": 4,
+      "silhouette": "superbike",
+      "colorOptions": [
+        {
+          "name": "Silver Blu Carbon",
+          "hex": "#3b82f6"
+        },
+        {
+          "name": "Icon Performance Black",
+          "hex": "#27272a"
+        }
+      ],
+      "description": "Featuring Öhlins Electronic Racing Suspension, full carbon bodywork, and IMU-driven slide, lift, and brake control telemetry."
+    },
+    {
+      "id": "aprilia-rsv4-factory",
+      "brand": "Aprilia",
+      "model": "RSV4 Factory 1100",
+      "year": 2026,
+      "category": "Superbike",
+      "price": 25999,
+      "engineCc": 1099,
+      "engineType": "65° V4 Longitudinal",
+      "horsepower": 217,
+      "torqueNm": 125,
+      "topSpeedKmh": 305,
+      "zeroToHundredSec": 2.7,
+      "weightKg": 202,
+      "seatHeightMm": 845,
+      "fuelCapacityL": 17.9,
+      "transmission": "6-speed w/ AQS",
+      "brakes": "Brembo Stylema dual 330mm",
+      "suspension": "Öhlins Smart EC 2.0",
+      "badge": "V4 Symphony",
+      "featured": false,
+      "stock": 3,
+      "silhouette": "superbike",
+      "colorOptions": [
+        {
+          "name": "Ultra Dark",
+          "hex": "#18181b"
+        },
+        {
+          "name": "Time Attack Red",
+          "hex": "#ef4444"
+        },
+        {
+          "name": "Speed White",
+          "hex": "#e2e8f0"
+        }
+      ],
+      "description": "Integrated double-fairing aerodynamics paired with Aprilia’s signature 1099cc 65-degree V4 and corner-by-corner adaptive electronics."
+    },
+    {
+      "id": "honda-cbr1000rr-r-sp",
+      "brand": "Honda",
+      "model": "CBR1000RR-R Fireblade SP",
+      "year": 2026,
+      "category": "Superbike",
+      "price": 28900,
+      "engineCc": 999,
+      "engineType": "Inline-4 DOHC Finger-Follower",
+      "horsepower": 217.5,
+      "torqueNm": 113,
+      "topSpeedKmh": 302,
+      "zeroToHundredSec": 2.7,
+      "weightKg": 201,
+      "seatHeightMm": 830,
+      "fuelCapacityL": 16.1,
+      "transmission": "6-speed w/ Quickshifter",
+      "brakes": "Brembo Stylema R",
+      "suspension": "Öhlins S-EC3.0 NPX",
+      "badge": "HRC Bred",
+      "featured": false,
+      "stock": 2,
+      "silhouette": "superbike",
+      "colorOptions": [
+        {
+          "name": "Grand Prix Red HRC",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Matte Pearl Morion Black",
+          "hex": "#1c1917"
+        }
+      ],
+      "description": "Developed with HRC RC213V MotoGP geometry, titanium connecting rods, and dual-motor throttle-by-wire for surgical apex precision."
+    },
+    {
+      "id": "ducati-panigale-v2",
+      "brand": "Ducati",
+      "model": "Panigale V2 Bayliss",
+      "year": 2026,
+      "category": "Supersport",
+      "price": 21495,
+      "engineCc": 955,
+      "engineType": "Superquadro L-Twin",
+      "horsepower": 155,
+      "torqueNm": 104,
+      "topSpeedKmh": 274,
+      "zeroToHundredSec": 3.1,
+      "weightKg": 197,
+      "seatHeightMm": 835,
+      "fuelCapacityL": 17,
+      "transmission": "6-speed w/ DQS EVO 2",
+      "brakes": "Brembo M4.32 monobloc",
+      "suspension": "Öhlins NIX30 / TTX36",
+      "badge": "Middleweight Icon",
+      "featured": false,
+      "stock": 5,
+      "silhouette": "supersport",
+      "colorOptions": [
+        {
+          "name": "Bayliss Tricolore",
+          "hex": "#e11d48"
+        },
+        {
+          "name": "Black on Black",
+          "hex": "#27272a"
+        }
+      ],
+      "description": "Nimble twin-cylinder chassis balanced with Öhlins suspension and a celebratory championship livery built for both canyon twisties and track days."
+    },
+    {
+      "id": "suzuki-hayabusa",
+      "brand": "Suzuki",
+      "model": "Hayabusa 25th Anniversary",
+      "year": 2026,
+      "category": "Hypersport",
+      "price": 19599,
+      "engineCc": 1340,
+      "engineType": "Inline-4 DOHC Ram-Air",
+      "horsepower": 190,
+      "torqueNm": 150,
+      "topSpeedKmh": 299,
+      "zeroToHundredSec": 2.8,
+      "weightKg": 264,
+      "seatHeightMm": 800,
+      "fuelCapacityL": 20,
+      "transmission": "6-speed bidirectional QS",
+      "brakes": "Brembo Stylema 4-piston",
+      "suspension": "KYB inverted 43mm DLC",
+      "badge": "Speed Legend",
+      "featured": false,
+      "stock": 3,
+      "silhouette": "hypersport",
+      "colorOptions": [
+        {
+          "name": "Glass Blaze Orange",
+          "hex": "#f97316"
+        },
+        {
+          "name": "Metallic Thunder Gray",
+          "hex": "#52525b"
+        }
+      ],
+      "description": "Aerodynamic grand-touring hypersport icon offering effortless 150 Nm midrange thrust, cruise control, and 6-axis IMU rider aids."
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BK-1001",
+      "type": "test_ride",
+      "bikeId": "bmw-m1000rr",
+      "bikeLabel": "BMW M 1000 RR",
+      "selectedColor": "Light White M Motorsport",
+      "customerName": "Aarav Mehta",
+      "email": "aarav.mehta@example.com",
+      "phone": "+1 415 555 0148",
+      "preferredDate": "2026-12-10",
+      "notes": "Track experience license holder, interested in M Competition package.",
+      "status": "confirmed",
+      "createdAt": "2026-12-05T11:30:00.000Z"
+    },
+    {
+      "id": "BK-1002",
+      "type": "reservation",
+      "bikeId": "ducati-panigale-v4r",
+      "bikeLabel": "Ducati Panigale V4 R",
+      "selectedColor": "Ducati Red",
+      "customerName": "Elena Vance",
+      "email": "elena.vance@example.com",
+      "phone": "+1 310 555 0192",
+      "preferredDate": "2026-12-14",
+      "notes": "Requesting dry clutch cover accessory quote at pickup.",
+      "status": "pending",
+      "createdAt": "2026-12-06T04:15:00.000Z"
+    }
+  ]
+}
